@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siirt Tanıtım - Ana Sayfa</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Sayfanın en az ekran boyu kadar olmasını sağlar */
+        }
+
+        /* Ana Sayfa Başlığı */
+        .page-title {
+            color: #2c3e50;
+            font-size: 3rem;
+            text-align: center;
+            margin: 20px 0;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+
+        /* TAM EKRAN SLIDER KODLARI */
+        .slider-container {
+            width: 100%; /* Sayfanın en solundan en sağına kadar */
+            height: 500px; /* Slider yüksekliği */
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        .slider-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Resmi kutuyu dolduracak şekilde ayarlar */
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+        }
+
+            .slider-image.active {
+                opacity: 1;
+            }
+
+        /* YAN YANA MENÜ KAPSAYICI */
+        .menu-container {
+            display: flex; /* Yan yana dizilmesini sağlar */
+            justify-content: center; /* Ortalar */
+            gap: 20px; /* Butonlar arası boşluk */
+            padding: 20px;
+            flex-wrap: wrap; /* Ekran küçülürse butonlar alta kayar */
+            flex-grow: 1; /* Orta kısmın boşluğu doldurmasını sağlar */
+        }
+
+        /* Menü Linkleri */
+        .menu-item {
+            text-decoration: none;
+            background-color: #ffffff;
+            color: #333;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border: 2px solid #eee;
+            border-radius: 50px; /* Oval butonlar */
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            min-width: 180px;
+            text-align: center;
+        }
+
+            /* Mouse Üzerine Geldiğinde */
+            .menu-item:hover {
+                background-color: #27ae60;
+                color: white;
+                border-color: #219150;
+                transform: translateY(-5px);
+                box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+            }
+
+        /* KAYNAKÇA BLOĞU (FOOTER) */
+        .footer-block {
+            width: 100%; /* En soldan en sağa */
+            background-color: #27ae60; /* Yeşil tonu */
+            color: white;
+            padding: 40px 0;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .footer-block h3 {
+            margin-top: 0;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-block p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="page-title">SİİRT</h1>
+
+    <div class="slider-container">
+        <img src="https://picsum.photos/id/1018/1600/500" alt="Siirt Manzarası 1" class="slider-image active">
+        <img src="https://picsum.photos/id/1015/1600/500" alt="Siirt Manzarası 2" class="slider-image">
+        <img src="https://picsum.photos/id/1019/1600/500" alt="Siirt Manzarası 3" class="slider-image">
+    </div>
+
+    <div class="menu-container">
+        <a href="meshur_lezzetleri.html" target="_blank" class="menu-item">Meşhur Lezzetleri</a>
+        <a href="gezilecek_yerleri.html" target="_blank" class="menu-item">Gezilecek Yerler</a>
+        <a href="tarihi.html" target="_blank" class="menu-item">Siirt'in Tarihi</a>
+    </div>
+
+    <footer class="footer-block">
+        <div class="footer-content">
+            <h3>KAYNAKÇA</h3>
+            <p>
+                Bu web sitesi Siirt'in kültürel mirasını tanıtmak amacıyla hazırlanmıştır.<br>
+                Kaynak 1: Siirt Valiliği Resmi Web Sitesi<br>
+                Kaynak 2: Kültür ve Turizm Bakanlığı Arşivi<br>
+                Kaynak 3: Yerel Araştırmalar ve Tarihi Belgeler
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // SLIDER GEÇİŞ SİSTEMİ
+        const images = document.querySelectorAll('.slider-image');
+        let currentImage = 0;
+
+        function showNextImage() {
+            images[currentImage].classList.remove('active');
+            currentImage = (currentImage + 1) % images.length;
+            images[currentImage].classList.add('active');
+        }
+
+        // 3 saniyede bir değiştir
+        setInterval(showNextImage, 3000);
+    </script>
+
+</body>
+</html>

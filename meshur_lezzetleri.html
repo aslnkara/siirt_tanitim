@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siirt Mutfağı - Meşhur Yemekler</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdfdfd;
+            margin: 0;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-left: 5px solid #27ae60;
+            padding-left: 15px;
+            margin-bottom: 40px;
+        }
+
+        /* Yemek Listesi Kapsayıcı */
+        .food-list {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start; /* Sola yaslar */
+            gap: 10px;
+        }
+
+        /* Yemek Başlıkları (Linkler) */
+        .food-item {
+            text-decoration: none;
+            color: #333;
+            font-size: 1.3rem;
+            font-weight: 500;
+            padding: 15px 25px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            width: 300px; /* Blok genişliği */
+            display: block;
+        }
+
+            /* Başına ">" işareti ekleme */
+            .food-item::before {
+                content: "> ";
+                color: #27ae60;
+                font-weight: bold;
+                margin-right: 10px;
+            }
+
+            /* Mouse üzerine gelince (Çok açık yeşil) */
+            .food-item:hover {
+                background-color: #e8f5e9; /* Çok açık yeşil tonu */
+                color: #1b5e20;
+                padding-left: 35px; /* Hafif sağa kayma efekti */
+            }
+
+        /* Sağ Alt Köşedeki Ana Sayfa Bağlantısı */
+        .back-home {
+            position: fixed;
+            right: 30px;
+            bottom: 30px;
+            text-decoration: none;
+            background-color: #ffffff;
+            color: #27ae60;
+            padding: 12px 25px;
+            border: 2px solid #27ae60;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+            .back-home:hover {
+                background-color: #27ae60;
+                color: white;
+            }
+    </style>
+</head>
+<body>
+
+    <h1>Meşhur Siirt Lezzetleri</h1>
+
+    <div class="food-list">
+        <a href="mihr_corbasi.html" target="_blank" class="food-item">Mihr Çorbası</a>
+        <a href="buryan_kebabi.html" target="_blank" class="food-item">Büryan Kebabı</a>
+        <a href="perde_pilavi.html" target="_blank" class="food-item">Perde Pilavı</a>
+        <a href="aside_tatlisi.html" target="_blank" class="food-item">Aside Tatlısı</a>
+        <a href="siirt_fistigi.html" target="_blank" class="food-item">Siirt Fıstığı</a>
+    </div>
+
+    <a href="index.html" class="back-home">Ana Sayfa</a>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siirt - Gezilecek Yerler</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f2; /* Görseldeki gibi hafif kırık beyaz/gri tonu */
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 3rem;
+            margin-bottom: 50px;
+            border-bottom: 4px solid #27ae60;
+            padding-bottom: 10px;
+        }
+
+        /* Liste Kapsayıcı */
+        .places-list {
+            max-width: 1000px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        /* Her bir Satır (Kart) */
+        .place-card {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: transparent;
+            text-decoration: none; /* Link alt çizgisini kaldırır */
+            color: inherit;
+            transition: transform 0.3s ease;
+        }
+
+            .place-card:hover {
+                transform: translateX(10px); /* Mouse gelince hafif sağa kaysın */
+            }
+
+        /* Resim Alanı (Görseldeki gibi yuvarlak köşeli) */
+        .place-image {
+            width: 250px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50px 15px 50px 15px; /* Özel yuvarlatılmış köşeler */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Metin Alanı */
+        .place-info {
+            flex: 1;
+        }
+
+            .place-info h2 {
+                margin: 0 0 10px 0;
+                color: #1a1a1a;
+                font-size: 1.8rem;
+                font-weight: bold;
+            }
+
+            .place-info p {
+                margin: 0;
+                color: #555;
+                line-height: 1.6;
+                text-align: justify;
+            }
+
+        /* Sağ Alt Köşedeki Ana Sayfa Butonu */
+        .back-home {
+            position: fixed;
+            right: 30px;
+            bottom: 30px;
+            text-decoration: none;
+            background-color: #ffffff;
+            color: #27ae60;
+            padding: 12px 25px;
+            border: 2px solid #27ae60;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+            .back-home:hover {
+                background-color: #27ae60;
+                color: white;
+            }
+    </style>
+</head>
+<body>
+
+    <h1>Gezilecek Yerler</h1>
+
+    <div class="places-list">
+
+        <a href="botan_vadisi.html" class="place-card">
+            <img src="botanvadisi.jpg" alt="Botan Vadisi" class="place-image">
+            <div class="place-info">
+                <h2>Botan Vadisi</h2>
+                <p>Dicle Nehri'nin en önemli kollarından biri olan Botan Çayı, eşine zor rastlanan coğrafi güzellikleri barındıran, Türkiye'nin en sarp ve dik vadilerinden birinin içinden akıyor. Trekking için muhteşem rotalar sunan vadide yürüyüşleriniz sırasında yol boyunca köylere uğrayarak alışveriş de yapabilirsiniz.</p>
+            </div>
+        </a>
+
+        <a href="ulu_camii.html" class="place-card">
+            <img src="ulucamii.jpg" alt="Ulu Camii" class="place-image">
+            <div class="place-info">
+                <h2>Ulu Camii</h2>
+                <p>Yüzyılların ötesinden gelen bu Selçuklu eserinde, Siirt'in sembolü haline gelen minarenin kaidesinde kufi yazılar, örgü ve yıldız motifleri bulunuyor. Siirt Ulu Camii, plan bakımından bölgede benzer örnekleri bulunan ulu camilerin öncüsü sayılıyor.</p>
+            </div>
+        </a>
+
+        <a href="tillo.html" class="place-card">
+            <img src="tillo.jpg" alt="Tillo" class="place-image">
+            <div class="place-info">
+                <h2>Tillo</h2>
+                <p>Süryanice'de "yüksek ruhlar" anlamına gelen Tillo'da Şeyh Mansur, İsmail Fakirullah ve Erzurumlu İbrahim Hakkı gibi pek çok İslam âlimi yetişmiştir. 1700'lerde İbrahim Hakkı Hazretleri'nin hocası için yaptığı ışık düzeneği bugün hala hayranlık uyandırmaktadır.</p>
+            </div>
+        </a>
+
+        <a href="cas_evleri.html" class="place-card">
+            <img src="casevleri.jpg" alt="Cas Evleri" class="place-image">
+            <div class="place-info">
+                <h2>Cas Evleri</h2>
+                <p>İsmini bölgede bulunan bir tür kireç taşı malzemesinin işlenmesi sonucunda üretilen özel harçtan alan Cas Evleri, genellikle iki veya üç katlı, özgün yöresel yapılardır. Cas Evleri'ndeki işçilik ve detaylar yerel mimarinin özgünlüğünü ortaya koyuyor.</p>
+            </div>
+        </a>
+
+    </div>
+
+    <a href="index.html" class="back-home">Ana Sayfa</a>
+
+</body>
+</html>
